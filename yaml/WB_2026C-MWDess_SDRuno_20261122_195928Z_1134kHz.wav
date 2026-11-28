@@ -319,6 +319,6 @@ radio-stations:
 location-qth: "JO30qu"
 location-country: "Germany"
 location-city: "Neunkirchen-Seelscheid"
-upload-user-fk: "### RM ID if any"
+upload-user-fk: "22152"
 filters: "no external filters"
 preamp-settings: "Attenuator used"
