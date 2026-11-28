@@ -16,7 +16,7 @@ antenna: "Wellbrook ALA with custom built loop (qm diameter, 2 windings), 13 m a
 recording-type: "SDRdx by SDRPlay"
 remark: "very strong and clear signal on 1476, high quality; Radio DARC unexpectedly\
   \ on 1476 kHz (norm. Museumsradio)"
-content: "MW band with special program on 1467 kHz: 10th aniversary of Radio Dessau "
+content: "MW band with special program on 1467 kHz: 10th aniversary of Radio Dessau , RX-location: Graz (AT)"
 radio-stations:
 - frequency: "531.0"
   snr: "36"
