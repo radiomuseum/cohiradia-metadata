@@ -1,5 +1,5 @@
 ---
-id: 
+id: 178
 uri: "HS_2026G/SDRuno_20261122_195959Z_1125kHz.wav"
 recording-date: "2026-11-22T20:15:35+01:00"
 duration: 3861
@@ -11,9 +11,11 @@ frequency-correction: 0.0
 encoding: "ci16"
 center-frequency: 1125.0
 bandwidth: 1250.0
-antenna: "Wellbrook ALA with custom built loop (qm diameter, 2 windings), 13 m above ground, orientation optimized for Roumoues"
+antenna: "Wellbrook ALA with custom built loop (qm diameter, 2 windings), 13 m above\
+  \ ground, orientation optimized for Roumoues"
 recording-type: "SDRdx by SDRPlay"
-remark: "very strong and clear signal on 1476, high quality; Radio DARC unexpectedly on 1476 kHz (norm. Museumsradio)"
+remark: "very strong and clear signal on 1476, high quality; Radio DARC unexpectedly\
+  \ on 1476 kHz (norm. Museumsradio)"
 content: "MW band with special program on 1467 kHz: 10th aniversary of Radio Dessau "
 radio-stations:
 - frequency: "531.0"
@@ -85,7 +87,8 @@ radio-stations:
   snr: "36"
   country: "G"
   programme: "BBC Radio 5 Live"
-  tx-site: "Droitwich/Mast A; Start Point; Stagshaw; Burghead; Postwick; Aberdeen/Redmoss; Barrow-in-Furness; Brighton/Southwick; Bexhill-on-Sea; Enniskillen; Folkestone;"
+  tx-site: "Droitwich/Mast A; Start Point; Stagshaw; Burghead; Postwick; Aberdeen/Redmoss;\
+    \ Barrow-in-Furness; Brighton/Southwick; Bexhill-on-Sea; Enniskillen; Folkestone;"
 - frequency: "702.0"
   snr: "10"
   country: "EGY"
@@ -165,7 +168,9 @@ radio-stations:
   snr: "39"
   country: "G"
   programme: "BBC Radio 5 Live, strong spur at 911.5 kHz"
-  tx-site: "Moorside Edge; Brookmans Park; Clevedon; Westerglen; Lisnagarvey/Blaw-Knox mast; Fareham; Bournemouth/Fern Barrow; Redruth/Lanner Hill; Whitehaven; Londonderry/Sherriff's Mount; Exeter/Pearce's Hill; Dartford Tunnel;"
+  tx-site: "Moorside Edge; Brookmans Park; Clevedon; Westerglen; Lisnagarvey/Blaw-Knox\
+    \ mast; Fareham; Bournemouth/Fern Barrow; Redruth/Lanner Hill; Whitehaven; Londonderry/Sherriff's\
+    \ Mount; Exeter/Pearce's Hill; Dartford Tunnel;"
 - frequency: "927.0"
   snr: "30"
   country: "I"
@@ -220,7 +225,8 @@ radio-stations:
   snr: "40"
   country: "G"
   programme: "TalkSPORT"
-  tx-site: "Droitwich/Mast C-D; Postwick; Dumfries; Tonbridge; Brighton/Southwick; Bournemouth/Fern Barrow; Dundee/Greenside Scalp; Hull/Paull; Stockton-on-Tees;"
+  tx-site: "Droitwich/Mast C-D; Postwick; Dumfries; Tonbridge; Brighton/Southwick;\
+    \ Bournemouth/Fern Barrow; Dundee/Greenside Scalp; Hull/Paull; Stockton-on-Tees;"
 - frequency: "1071.0"
   snr: "33"
   country: "I"
@@ -229,13 +235,15 @@ radio-stations:
 - frequency: "1080.0"
   snr: "28"
   country: "E"
-  programme: "SER Andalucía; SER Aragón; Onda Cero, Onda Cero Castilla-La Mancha; SER Galicia"
+  programme: "SER Andalucía; SER Aragón; Onda Cero, Onda Cero Castilla-La Mancha;\
+    \ SER Galicia"
   tx-site: "Granada; Huesca; La Coruña/Elviña; Toledo/Mirador del Greco"
 - frequency: "1089.0"
   snr: "41"
   country: "G"
   programme: "TalkSPORT"
-  tx-site: "Brookmans Park/North T aeria; Westerglen; Washford; Moorside Edge; Lisnagarvey; Dartford Tunnel"
+  tx-site: "Brookmans Park/North T aeria; Westerglen; Washford; Moorside Edge; Lisnagarvey;\
+    \ Dartford Tunnel"
 - frequency: "1098.0"
   snr: "17"
   country: "I"
@@ -429,7 +437,8 @@ radio-stations:
 - frequency: "1602.0"
   snr: "28"
   country: "E"
-  programme: "SER Murcia; SER Andalucía; SEREAJ30, SER Com.Valenciana; SEREAJ64; weak and many interferences"
+  programme: "SER Murcia; SER Andalucía; SEREAJ30, SER Com.Valenciana; SEREAJ64; weak\
+    \ and many interferences"
   tx-site: "Cartagena; Linares; Onteniente=Ontinyent; Segovia/CL-601a;"
 - frequency: "1602.0"
   snr: "28"
@@ -480,6 +489,6 @@ location-longitude: "15° 26′ 17″ O"
 location-latitude: "47° 4′ 16″ N"
 location-country: "AT"
 location-city: "Graz"
-upload-user-fk: "3642"
+upload-user-fk: 3642
 filters: "on board default for MW"
 preamp-settings: "on board"
