@@ -1,5 +1,5 @@
 ---
-id: 
+id: 180
 uri: "WB_2026C/MWDess_SDRuno_20261122_195928Z_1134kHz.wav"
 recording-date: "2026-11-22T19:59:28+01:00"
 duration: 3640
@@ -14,7 +14,8 @@ bandwidth: 1000.0
 antenna: "Dipole"
 recording-type: "RSP1a"
 remark: "1476 kHz program also available on SW, see other recordings in the archive"
-content: "10th Anniversary SM Radio Dessau 1467 kHz via F/MCO Roumoules, RX-location: Neunkirchen-Seelscheid (D)"
+content: "10th Anniversary SM Radio Dessau 1467 kHz via F/MCO Roumoules, RX-location:\
+  \ Neunkirchen-Seelscheid (D)"
 radio-stations:
 - frequency: "648.0"
   snr: "27"
@@ -29,8 +30,12 @@ radio-stations:
 - frequency: "693.0"
   snr: "37"
   country: "G"
-  programme: "BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; "
-  tx-site: "Droitwich/Mast A; Start Point; Stagshaw; Burghead; Postwick; Aberdeen/Redmoss; Barrow-in-Furness; Brighton/Southwick; Bexhill-on-Sea; Enniskillen; Folkestone; "
+  programme: "BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo\
+    \ Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name;\
+    \ BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC\
+    \ Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; "
+  tx-site: "Droitwich/Mast A; Start Point; Stagshaw; Burghead; Postwick; Aberdeen/Redmoss;\
+    \ Barrow-in-Furness; Brighton/Southwick; Bexhill-on-Sea; Enniskillen; Folkestone; "
 - frequency: "720.0"
   snr: "46"
   country: "D"
@@ -44,7 +49,8 @@ radio-stations:
 - frequency: "765.0"
   snr: "27"
   country: "ARS"
-  programme: "SBA Al-Quran al-KarimNo Name; SBA Al-Quran al-KarimNo Name; SBA Al-Quran al-KarimNo Name; "
+  programme: "SBA Al-Quran al-KarimNo Name; SBA Al-Quran al-KarimNo Name; SBA Al-Quran\
+    \ al-KarimNo Name; "
   tx-site: "Al-Aflaj/Layla; Qurayyat; Al-Hofuf=Al-Hufuf; "
 - frequency: "774.0"
   snr: "25"
@@ -94,8 +100,13 @@ radio-stations:
 - frequency: "909.0"
   snr: "37"
   country: "G"
-  programme: "BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; "
-  tx-site: "Moorside Edge; Brookmans Park; Clevedon; Westerglen; Lisnagarvey/Blaw-Knox mast; Fareham; Bournemouth/Fern Barrow; Redruth/Lanner Hill; Whitehaven; Londonderry/Sherriff's Mount; Exeter/Pearce's Hill; Dartford Tunnel; "
+  programme: "BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo\
+    \ Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name;\
+    \ BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC\
+    \ Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; BBC Radio 5 LiveNo Name; "
+  tx-site: "Moorside Edge; Brookmans Park; Clevedon; Westerglen; Lisnagarvey/Blaw-Knox\
+    \ mast; Fareham; Bournemouth/Fern Barrow; Redruth/Lanner Hill; Whitehaven; Londonderry/Sherriff's\
+    \ Mount; Exeter/Pearce's Hill; Dartford Tunnel; "
 - frequency: "927.0"
   snr: "31"
   country: "I"
@@ -154,8 +165,11 @@ radio-stations:
 - frequency: "1026.0"
   snr: "5"
   country: "E"
-  programme: "SEREAJ56, SER Castilla y León; SEREAJ61, SER Andalucía, feed by FM 100.0; SEREAJ58, SER Andalucía; SEREAJ19, SER Asturias; SEREAJ11, SER Cataluña; SEREAJ48, SER Galicia; "
-  tx-site: "Salamanca/Ctra. Béjar; Jaén; Jerez de la Frontera; Oviedo; Tarragona/Reus; Vigo/Sampaio; "
+  programme: "SEREAJ56, SER Castilla y León; SEREAJ61, SER Andalucía, feed by FM 100.0;\
+    \ SEREAJ58, SER Andalucía; SEREAJ19, SER Asturias; SEREAJ11, SER Cataluña; SEREAJ48,\
+    \ SER Galicia; "
+  tx-site: "Salamanca/Ctra. Béjar; Jaén; Jerez de la Frontera; Oviedo; Tarragona/Reus;\
+    \ Vigo/Sampaio; "
 - frequency: "1035.0"
   snr: "29"
   country: "G"
@@ -164,8 +178,11 @@ radio-stations:
 - frequency: "1053.0"
   snr: "44"
   country: "G"
-  programme: "TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; "
-  tx-site: "Droitwich/Mast C-D; Postwick; Dumfries; Tonbridge; Brighton/Southwick; Bournemouth/Fern Barrow; Dundee/Greenside Scalp; Hull/Paull; Stockton-on-Tees; "
+  programme: "TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name;\
+    \ TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo\
+    \ Name; "
+  tx-site: "Droitwich/Mast C-D; Postwick; Dumfries; Tonbridge; Brighton/Southwick;\
+    \ Bournemouth/Fern Barrow; Dundee/Greenside Scalp; Hull/Paull; Stockton-on-Tees; "
 - frequency: "1071.0"
   snr: "28"
   country: "G"
@@ -174,18 +191,23 @@ radio-stations:
 - frequency: "1080.0"
   snr: "27"
   country: "E"
-  programme: "SEREAJ16, SER Andalucía; SEREAJ22, SER Aragón; Onda CeroEAJ49, Onda Cero Castilla-La Mancha; SEREAJ41, SER Galicia; "
+  programme: "SEREAJ16, SER Andalucía; SEREAJ22, SER Aragón; Onda CeroEAJ49, Onda\
+    \ Cero Castilla-La Mancha; SEREAJ41, SER Galicia; "
   tx-site: "Granada; Huesca; Toledo/Mirador del Greco; La Coruña/Elviña; "
 - frequency: "1089.0"
   snr: "2"
   country: "G"
-  programme: "TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; "
-  tx-site: "Brookmans Park/North T aeria; Westerglen; Washford; Moorside Edge; Lisnagarvey; Dartford Tunnel; "
+  programme: "TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name;\
+    \ TalkSPORTNo Name; TalkSPORTNo Name; "
+  tx-site: "Brookmans Park/North T aeria; Westerglen; Washford; Moorside Edge; Lisnagarvey;\
+    \ Dartford Tunnel; "
 - frequency: "1107.0"
   snr: "26"
   country: "G"
-  programme: "TalkSPORTNo Name; MFR 2No Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; TalkSPORTNo Name; "
-  tx-site: "Lydd/Romney Marsh; Tarbat Ness (Inverness); Boston/Kirton Drove; Duxhurst; Fareham; Wallasey; "
+  programme: "TalkSPORTNo Name; MFR 2No Name; TalkSPORTNo Name; TalkSPORTNo Name;\
+    \ TalkSPORTNo Name; TalkSPORTNo Name; "
+  tx-site: "Lydd/Romney Marsh; Tarbat Ness (Inverness); Boston/Kirton Drove; Duxhurst;\
+    \ Fareham; Wallasey; "
 - frequency: "1170.0"
   snr: "39"
   country: "SVN"
@@ -204,12 +226,14 @@ radio-stations:
 - frequency: "1197.0"
   snr: "20"
   country: "ROU"
-  programme: "SRR Radio Târgu Mureș/MarosvásárhelHarris DX-15 tx, was planned to relay SRR Radio Brașov FM from 01Oct2018; "
+  programme: "SRR Radio Târgu Mureș/MarosvásárhelHarris DX-15 tx, was planned to relay\
+    \ SRR Radio Brașov FM from 01Oct2018; "
   tx-site: "Brașov/Bod Colonie; "
 - frequency: "1224.0"
   snr: "1"
   country: "HOL"
-  programme: "Radio 1224No Name; Radio TurkiyemNo Name; No NameNo Name; PiratensoundNo Name; "
+  programme: "Radio 1224No Name; Radio TurkiyemNo Name; No NameNo Name; PiratensoundNo\
+    \ Name; "
   tx-site: "Lunteren; Voorburg; Bathmen; Lemele; "
 - frequency: "1260.0"
   snr: "29"
@@ -219,12 +243,14 @@ radio-stations:
 - frequency: "1278.0"
   snr: "34"
   country: "UKR"
-  programme: "UR1 Pershiy kanalback 08Mar2022, ex UR 3 Radio Kul'tura, closed 01Feb2018, ex UR Radio Ukraine International (until 31Dec2017); "
+  programme: "UR1 Pershiy kanalback 08Mar2022, ex UR 3 Radio Kul'tura, closed 01Feb2018,\
+    \ ex UR Radio Ukraine International (until 31Dec2017); "
   tx-site: "Kurisove; "
 - frequency: "1287.0"
   snr: "3"
   country: "E"
-  programme: "SEREAJ68, SER Galicia; SEREAJ27, SER Castilla y León; SEREAJ42, SER Cataluña; "
+  programme: "SEREAJ68, SER Galicia; SEREAJ27, SER Castilla y León; SEREAJ42, SER\
+    \ Cataluña; "
   tx-site: "Lugo/As Arierias; Burgos/Cortes; Lleida=Lérida/Granyena; "
 - frequency: "1296.0"
   snr: "29"
@@ -244,7 +270,8 @@ radio-stations:
 - frequency: "1341.0"
   snr: "34"
   country: "E"
-  programme: "Onda CeroEAJ65, Onda Cero Castilla-La Mancha; SEREAJ63, SER Castilla y León; Onda CeroEAJ60, Onda Cero Andalucía; "
+  programme: "Onda CeroEAJ65, Onda Cero Castilla-La Mancha; SEREAJ63, SER Castilla\
+    \ y León; Onda CeroEAJ60, Onda Cero Andalucía; "
   tx-site: "Ciudad Real/Ctra. Piedrabuena; León Vilecha; Almería; "
 - frequency: "1368.0"
   snr: "32"
@@ -254,22 +281,29 @@ radio-stations:
 - frequency: "1386.0"
   snr: "38"
   country: "LTU"
-  programme: "Radio Baltic Waves InternationalNautel NX-300 tx, max 300 kW, new tx site since 21Apr2017; "
+  programme: "Radio Baltic Waves InternationalNautel NX-300 tx, max 300 kW, new tx\
+    \ site since 21Apr2017; "
   tx-site: "Viešintos; "
 - frequency: "1395.0"
   snr: "31"
   country: "HOL"
-  programme: "Columbia AMmoved from 1485 kHz; Sterrekijker AMmoved from 1332 kHz, 05/2019; Radio Seabreezetx relocated from Akkrum, ex Atlantis Amsterdam and Atlantis Gold 1395; Happy AMNo Name; Borrelronderadio HRI-mxBorrelronderadio programma 1 (Muziek), ex Haaglanden Radio Internationaal; Radio SeabreezeNo Name; "
+  programme: "Columbia AMmoved from 1485 kHz; Sterrekijker AMmoved from 1332 kHz,\
+    \ 05/2019; Radio Seabreezetx relocated from Akkrum, ex Atlantis Amsterdam and\
+    \ Atlantis Gold 1395; Happy AMNo Name; Borrelronderadio HRI-mxBorrelronderadio\
+    \ programma 1 (Muziek), ex Haaglanden Radio Internationaal; Radio SeabreezeNo\
+    \ Name; "
   tx-site: "Aalst; Elim; Grou/Aquaverium; Middelburg; Voorburg; Laren; "
 - frequency: "1413.0"
   snr: "35"
   country: "G"
-  programme: "BBC Radio GloucestershireNo Name; Premier Christian RadioNo Name; Premier Christian RadioNo Name; "
+  programme: "BBC Radio GloucestershireNo Name; Premier Christian RadioNo Name; Premier\
+    \ Christian RadioNo Name; "
   tx-site: "Berkeley Heath; Dartford Marshes; Heathrow Airport; "
 - frequency: "1413.0"
   snr: "1"
   country: "MDA"
-  programme: "Vesti FMspurs on 1395.5 and 1430.5 kHz, ex Voice of Russia, China Radio Int., TWR Europe; "
+  programme: "Vesti FMspurs on 1395.5 and 1430.5 kHz, ex Voice of Russia, China Radio\
+    \ Int., TWR Europe; "
   tx-site: "Grigoriopol/Maiac; "
 - frequency: "1422.0"
   snr: "30"
@@ -279,7 +313,8 @@ radio-stations:
 - frequency: "1458.0"
   snr: "44"
   country: "G"
-  programme: "Lyca Radio 1458uses 14 kHz bandwidth, ex Sunrise Radio; GoldNo Name; BBC Asian NetworkNo Name; "
+  programme: "Lyca Radio 1458uses 14 kHz bandwidth, ex Sunrise Radio; GoldNo Name;\
+    \ BBC Asian NetworkNo Name; "
   tx-site: "Brookmans Park/4 wire T aeri; Ashton Moss/Arqiva; Birmingham/Langley Mill-A; "
 - frequency: "1467.0"
   snr: "32"
@@ -294,7 +329,8 @@ radio-stations:
 - frequency: "1485.0"
   snr: "18"
   country: "E"
-  programme: "SEREAJ32, SER Cantabria, assigned 1 kW; SEREAJ72, assigned 1 kW; SEREAJ12, assigned 1 kW; SEREAJ21, assigned 1 kW, maybe using less!; "
+  programme: "SEREAJ32, SER Cantabria, assigned 1 kW; SEREAJ72, assigned 1 kW; SEREAJ12,\
+    \ assigned 1 kW; SEREAJ21, assigned 1 kW, maybe using less!; "
   tx-site: "Santander/Soto de la Marina; Zamora; Alcoy; Melilla; "
 - frequency: "1521.0"
   snr: "1"
@@ -314,11 +350,13 @@ radio-stations:
 - frequency: "1602.0"
   snr: "3"
   country: "E"
-  programme: "SEREAJ54, assigned 1 kW, SER Murcia; SEREAJ37, assigned 1 kW, SER Andalucía, feed by 102.3 FM; SEREAJ30, assigned 1 kW, SER Com.Valenciana; SEREAJ64, assigned 1 kW; "
+  programme: "SEREAJ54, assigned 1 kW, SER Murcia; SEREAJ37, assigned 1 kW, SER Andalucí\
+    a, feed by 102.3 FM; SEREAJ30, assigned 1 kW, SER Com.Valenciana; SEREAJ64, assigned\
+    \ 1 kW; "
   tx-site: "Cartagena; Linares; Onteniente=Ontinyent; Segovia/CL-601a; "
-location-qth: "JO30qu"
 location-country: "Germany"
 location-city: "Neunkirchen-Seelscheid"
-upload-user-fk: "22152"
+location-qth: "JO30qu"
+upload-user-fk: 22152
 filters: "no external filters"
 preamp-settings: "Attenuator used"
