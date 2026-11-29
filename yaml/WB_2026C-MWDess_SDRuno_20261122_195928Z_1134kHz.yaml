@@ -13,7 +13,7 @@ center-frequency: 1134.5
 bandwidth: 1000.0
 antenna: "Dipole"
 recording-type: "RSP1a"
-remark: "1476 kHz program also available on SW, see other recordings in the archive"
+remark: "1476 kHz program also available on SW, see other recordings in the archive ; Retune-loops for 873 kHz Norfolk 1566 kHz BBC Sommerset"
 content: "10th Anniversary SM Radio Dessau 1467 kHz via F/MCO Roumoules, RX-location:\
   \ Neunkirchen-Seelscheid (D)"
 radio-stations:
