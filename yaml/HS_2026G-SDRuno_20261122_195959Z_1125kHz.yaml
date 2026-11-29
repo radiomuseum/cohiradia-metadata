@@ -15,7 +15,7 @@ antenna: "Wellbrook ALA with custom built loop (qm diameter, 2 windings), 13 m a
   \ ground, orientation optimized for Roumoues"
 recording-type: "SDRdx by SDRPlay"
 remark: "very strong and clear signal on 1476, high quality; Radio DARC unexpectedly\
-  \ on 1476 kHz (norm. Museumsradio)"
+  \ on 1476 kHz (norm. Museumsradio), there are also recordings available for the 49m band (6070 and 6095 kHz) and 31m (9670kHz)"
 content: "10th Anniversary SM Radio Dessau 1467 kHz via F/MCO Roumoules, RX-location: Graz (AT)"
 radio-stations:
 - frequency: "531.0"
