@@ -1,8 +1,8 @@
 ---
-id: 
+id: 184
 uri: "HS_2026H/SW_Dessau_49m__1_20261122_110106_6050kHz.wav"
 recording-date: "2026-11-22T11:01:06+01:00"
-duration: 10730.0
+duration: 10730
 band: "SW 49m"
 frequency-unit: "kHz"
 frequency-low: 5883.33
@@ -11,7 +11,8 @@ frequency-correction: 0.0
 encoding: "ci16"
 center-frequency: 6050.0
 bandwidth: 333.333
-antenna: "Wellbrook ALA with custom built loop (qm diameter, 2 windings), 13 m above ground"
+antenna: "Wellbrook ALA with custom built loop (qm diameter, 2 windings), 13 m above\
+  \ ground"
 recording-type: "RSPdx"
 remark: "there are also recordings available for the 31m band (9670 kHz) and MW (1467kHz)"
 content: "10th Anniversary SM Radio Dessau 49m 6095kHz via D/Nauen"
@@ -55,6 +56,6 @@ location-longitude: "15° 26′ 17″ O"
 location-latitude: "47° 4′ 16″ N"
 location-country: "AT"
 location-city: "Graz"
-upload-user-fk: "3642"
+upload-user-fk: 3642
 filters: "none"
 preamp-settings: "built-in LNA"
