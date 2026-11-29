@@ -1,8 +1,8 @@
 ---
-id: 
+id: 182
 uri: "WB_2026D/SDRuno_20261122_125753Z_9650kHz.wav"
 recording-date: "2026-11-22T12:57:53+01:00"
-duration: 10936.0
+duration: 10936
 band: "SW 31m"
 frequency-unit: "kHz"
 frequency-low: 9399.5
@@ -13,7 +13,8 @@ center-frequency: 9649.5
 bandwidth: 500.0
 antenna: "Dipole 2x19m 10m high"
 recording-type: "RSP1a, SDRPlay"
-remark: "there are also recordings available for the 49m band (6070 and 6095 kHz) and MW (1467kHz)"
+remark: "there are also recordings available for the 49m band (6070 and 6095 kHz)\
+  \ and MW (1467kHz)"
 content: "10th Anniversary SM Radio Dessau via G/Woofferton"
 radio-stations:
 - frequency: "9480.0"
@@ -61,9 +62,9 @@ radio-stations:
   country: "TWN/CHN"
   programme: "R.Taiwan Int."
   tx-site: "Tamsui"
-location-qth: "JO30qu"
 location-country: "Germany"
 location-city: "Neunkirchen-Seelscheid"
-upload-user-fk: "22152"
+location-qth: "JO30qu"
+upload-user-fk: 22152
 filters: "no external filter"
 preamp-settings: "Attenuator used"
